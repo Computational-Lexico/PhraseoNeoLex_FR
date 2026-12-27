@@ -1,6 +1,22 @@
 # PhraseoNeoLex-FR 4.0 — Corpus réel et connaissances phraséologiques
+# PhraseoNeoLex-FR 4.0 — Corpus réel et connaissances phraséologiques
 
-**Objectif : détecter et interpréter les néologismes phraséologiques du français (formes, variantes et nouveaux sens), et non simplement repérer des séquences inconnues.** Projet de recherche de Lian CHEN, évolution du prototype 3.0 et de PhrasNeoLex / OntoPhraseology-MWEs.
+**Auteur et responsable scientifique : Lian CHEN (陈恋)**  
+Docteure en sciences du langage  
+Laboratoire Ligérien de Linguistique (LLL, UMR 7270)  
+Université d'Orléans, France
+
+**Objectif :** détecter et interpréter les néologismes
+phraséologiques du français (formes, variantes et nouveaux sens),
+et non simplement repérer des séquences inconnues.
+
+PhraseoNeoLex-FR est un projet de recherche conçu et développé
+par Lian CHEN, dans le prolongement de ses travaux sur la
+phraséologie, la lexicographie computationnelle et le traitement
+automatique des langues. Il constitue une évolution du prototype
+3.0 et des projets PhrasNeoLex et OntoPhraseology-MWEs.
+
+
 
 ## Installation sur votre Google Drive (中文)
 1. 解压 ZIP，**把新版的 notebooks、phraseoneolex_fr、configs、docs、tests、templates、requirements 文件复制到已有的 `MyDrive/Colab Notebooks/PhraseoNeoLex_FR`**。保留所有原来的 data 与 results，不要删除或覆盖真实语料和已完成的人工作业。可以先备份 3.0 的代码。ZIP 不含你私人 Drive 中的新闻语料、外部词典、PARSEME 数据或人工作业。
@@ -78,3 +94,47 @@ Les fonctions des notebooks sont réutilisables dans des scripts Python. Lancer 
 
 ## Limitations
 Aucun résultat empirique sur le corpus privé n'a été calculé. Tests sur fixtures de formats et ancien exemple artificiel, pas sur vos archives réelles ni sur GPU Colab. Si un import de ressource échoue, 01 arrête par défaut : corriger l'adaptateur à partir de véritables en-têtes/extraits, jamais inventer d'entrées. Le mining exhaustif des n-grammes nécessite de la RAM. LGLex n'est importé que par le format texte documenté, les schémas de votre copie sont à confirmer. La recherche neuronale reclasse les 50 meilleurs voisins graphiques par défaut, donc peut manquer certains rapprochements sémantiques éloignés. Les séquences discontinues, hapax, variations flexionnelles non normalisées et nouveaux sens rares restent difficiles. La fréquence croissante, l'absence du dictionnaire et les divergences distributionnelles ne prouvent pas la néologie. Tous les candidats doivent être confirmés manuellement; les métriques sont conditionnelles au pool annoté. Ne redistribuer aucun article ni extrait sans autorisation.
+
+
+## Auteur et responsabilité scientifique
+
+**Lian CHEN (陈恋)**
+
+Docteure en sciences du langage  
+Laboratoire Ligérien de Linguistique (LLL, UMR 7270)  
+Université d'Orléans, France
+
+Domaines de recherche : phraséologie, lexicologie,
+lexicographie computationnelle, néologie, expressions
+polylexicales (EMM/MWEs), linguistique de corpus,
+ontologies lexicales et traitement automatique des langues.
+
+- Site web : https://lianchen.fr/
+- HAL : https://cv.hal.science/lian-chen
+- GitHub : https://github.com/Computational-Lexico
+- Projet associé :
+  https://github.com/Computational-Lexico/OntoPhraseology-MWEs
+
+## Citation
+
+Si vous utilisez ce projet, son code source ou sa méthodologie
+dans vos travaux de recherche, merci de citer :
+
+CHEN, Lian (2026). *PhraseoNeoLex-FR 4.0: A Linguistically
+Grounded Computational Framework for French Phraseological
+Neologism Identification and Analysis*. Research software,
+version 4.0. Computational-Lexico.
+
+https://github.com/Computational-Lexico/PhraseoNeoLex_FR
+
+## Licence
+
+Le code source de PhraseoNeoLex-FR est distribué sous
+licence MIT.
+
+Les corpus, dictionnaires, ontologies et autres ressources
+linguistiques externes restent soumis à leurs licences
+respectives. La licence MIT du code source ne s'étend pas
+automatiquement aux données et ressources tierces.
+
+Copyright © 2026 Lian CHEN.
