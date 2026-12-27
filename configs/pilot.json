@@ -1,0 +1,39 @@
+{
+  "windows": [
+    {
+      "id": "train",
+      "history_start": 2015,
+      "start": 2018,
+      "end": 2019
+    },
+    {
+      "id": "dev",
+      "history_start": 2015,
+      "start": 2020,
+      "end": 2021
+    },
+    {
+      "id": "test",
+      "history_start": 2015,
+      "start": 2022,
+      "end": 2025
+    }
+  ],
+  "n_min": 2,
+  "n_max": 6,
+  "min_freq": 5,
+  "min_docs": 3,
+  "max_candidates": 250,
+  "max_contexts_per_period": 16,
+  "seed": 42,
+  "min_semantic_docs": 5,
+  "permutations": 49,
+  "clusters": 3,
+  "retrieval_k": 10,
+  "model_id": "almanach/camembert-base",
+  "revision": null,
+  "batch_size": 16,
+  "max_length": 256,
+  "reference_top_k": 10,
+  "publication_note": "Choose and preregister windows and thresholds before seeing test results. A history starting in 2015 cannot establish pre-2015 absence."
+}
