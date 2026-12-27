@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+title: "PhraseoNeoLex-FR: A Linguistically Grounded Computational Framework for French Phraseological Neologism Identification and Analysis"
+authors:
+  - family-names: "CHEN"
+    given-names: "Lian"
+    affiliation: "Laboratoire Ligérien de Linguistique (LLL, UMR 7270), Université d'Orléans, France"
+version: "4.0"
+type: software
+license: MIT
+repository-code: "https://github.com/Computational-Lexico/PhraseoNeoLex_FR"
+url: "https://lianchen.fr/"
+keywords:
+  - Phraseology
+  - Phraseological neologisms
+  - Multiword expressions
+  - Computational lexicography
+  - Natural language processing
+  - Lexical knowledge
+  - Semantic change
+  - Corpus linguistics
+  - French
