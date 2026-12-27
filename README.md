@@ -1,5 +1,5 @@
 # PhraseoNeoLex-FR 4.0 — Corpus réel et connaissances phraséologiques
-# PhraseoNeoLex-FR 4.0 — Corpus réel et connaissances phraséologiques
+
 
 **Auteur et responsable scientifique : Lian CHEN (陈恋)**  
 Docteure en sciences du langage  
